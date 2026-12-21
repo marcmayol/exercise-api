@@ -1,0 +1,78 @@
+{
+  "slug": "side-lying-neck-flexion",
+  "name": {
+    "es": "Flexión lateral de cuello con disco",
+    "en": "Weighted side-lying neck flexion"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "plate",
+    "es": "Disco",
+    "en": "Weight plate"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [
+    {
+      "id": "trapezius",
+      "es": "Trapecio",
+      "en": "Trapezius"
+    }
+  ],
+  "instructions": {
+    "es": [
+      "Túmbate de lado en un banco plano, con el hombro de abajo en el borde y la cabeza fuera.",
+      "Apoya un disco ligero sobre el lado de la cabeza que queda arriba y sujétalo con la mano. Empieza sin peso si es la primera vez.",
+      "Baja la cabeza de lado, despacio, hasta notar un estiramiento suave, con la cara mirando siempre al frente.",
+      "Sube llevando la oreja de arriba hacia el hombro. Al acabar la serie, cambia de lado."
+    ],
+    "en": [
+      "Lie on your side on a flat bench with your lower shoulder at the edge and your head off the end.",
+      "Rest a light plate on the upper side of your head and hold it with your hand. Start without weight if it is your first time.",
+      "Lower your head sideways slowly until you feel a gentle stretch, always facing straight ahead.",
+      "Raise it by bringing your upper ear towards your shoulder. Switch sides when you finish the set."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Girar la cara hacia el techo o hacia el suelo.",
+      "Encoger el hombro hacia la oreja en vez de mover la cabeza.",
+      "Entrenar un lado más que el otro."
+    ],
+    "en": [
+      "Turning your face towards the ceiling or floor.",
+      "Shrugging your shoulder towards your ear instead of moving your head.",
+      "Training one side more than the other."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "El mismo ejercicio sin disco.",
+      "Flexión lateral de cuello sentado, con la mano como resistencia.",
+      "Rotación de cuello en banco inclinado."
+    ],
+    "en": [
+      "Same exercise without a plate.",
+      "Seated lateral neck flexion using your hand for resistance.",
+      "Neck rotation on an incline bench."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion-f.svg"
+  }
+}

@@ -1211,6 +1211,54 @@
       "Rodillas altas de pie."
     ]
   },
+  "neck-curl": {
+    "mistakes": [
+      "Despegar los hombros del banco y convertirlo en un abdominal.",
+      "Dejar caer la cabeza de golpe en la bajada.",
+      "Empezar en frío, sin uno o dos minutos de movimientos suaves de cuello."
+    ],
+    "alternatives": [
+      "Chin tuck (retracción de cuello).",
+      "El mismo gesto tumbado en el suelo, con menos recorrido.",
+      "Curl de cuello con disco cuando domines el movimiento."
+    ]
+  },
+  "neck-extension": {
+    "mistakes": [
+      "Pasar de la línea de la espalda y doblar el cuello hacia atrás.",
+      "Subir con impulso en vez de hacerlo despacio.",
+      "Arquear la zona lumbar para levantar más la cabeza."
+    ],
+    "alternatives": [
+      "Extensión de cuello con arnés cuando domines el movimiento.",
+      "Chin tuck (retracción de cuello).",
+      "Encogimientos con mancuernas para el trapecio."
+    ]
+  },
+  "neck-harness-extension": {
+    "mistakes": [
+      "Mover el tronco para levantar el disco.",
+      "Echar la cabeza hacia atrás más allá de la línea de la espalda.",
+      "Balancear el disco con repeticiones rápidas."
+    ],
+    "alternatives": [
+      "Extensión de cuello tumbado sin peso.",
+      "El mismo ejercicio sentado en un banco, con los antebrazos en los muslos.",
+      "Encogimientos con mancuernas para el trapecio."
+    ]
+  },
+  "neck-rotation": {
+    "mistakes": [
+      "Girar rápido o a tirones.",
+      "Forzar el final del recorrido.",
+      "Levantar o girar los hombros junto con la cabeza."
+    ],
+    "alternatives": [
+      "Rotación de cuello sentado o de pie.",
+      "Flexión lateral de cuello tumbado.",
+      "Chin tuck (retracción de cuello)."
+    ]
+  },
   "neutral-grip-pulldown": {
     "mistakes": [
       "Echar mucho el tronco hacia atrás.",
@@ -1499,6 +1547,18 @@
       "Remo en polea baja con triángulo."
     ]
   },
+  "side-lying-neck-flexion": {
+    "mistakes": [
+      "Girar la cara hacia el techo o hacia el suelo.",
+      "Encoger el hombro hacia la oreja en vez de mover la cabeza.",
+      "Entrenar un lado más que el otro."
+    ],
+    "alternatives": [
+      "El mismo ejercicio sin disco.",
+      "Flexión lateral de cuello sentado, con la mano como resistencia.",
+      "Rotación de cuello en banco inclinado."
+    ]
+  },
   "side-plank": {
     "mistakes": [
       "Dejar caer la cadera hacia el suelo (rompe la línea del cuerpo).",
@@ -1785,6 +1845,18 @@
       "Pino con los pies apoyados en la pared a la altura de la cadera.",
       "Press de hombros con mancuernas.",
       "Plancha con el peso adelantado sobre las manos."
+    ]
+  },
+  "weighted-neck-curl": {
+    "mistakes": [
+      "Cargar demasiado peso antes de dominar el movimiento sin carga.",
+      "Tirar del disco con los brazos en vez de mover el cuello.",
+      "Apoyar el disco directamente en la frente, sin toalla ni acolchado."
+    ],
+    "alternatives": [
+      "Curl de cuello sin peso.",
+      "Una mancuerna ligera bien apoyada en lugar del disco.",
+      "Chin tuck (retracción de cuello)."
     ]
   },
   "wrist-curl": {

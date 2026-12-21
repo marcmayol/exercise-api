@@ -4,7 +4,7 @@
     "es": "Peso corporal",
     "en": "Bodyweight"
   },
-  "count": 56,
+  "count": 59,
   "exercises": [
     {
       "slug": "box-squat",
@@ -1237,6 +1237,72 @@
         "female": "https://marcmayol.com/exercise-api/images/lying-leg-raise-f.jpg"
       },
       "url": "https://marcmayol.com/exercise-api/v1/exercises/lying-leg-raise.json"
+    },
+    {
+      "slug": "neck-curl",
+      "name": {
+        "es": "Curl de cuello tumbado",
+        "en": "Lying neck curl"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-curl-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-curl-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/neck-curl.json"
+    },
+    {
+      "slug": "neck-extension",
+      "name": {
+        "es": "Extensión de cuello tumbado",
+        "en": "Lying neck extension"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-extension-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-extension-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/neck-extension.json"
+    },
+    {
+      "slug": "neck-rotation",
+      "name": {
+        "es": "Rotación de cuello en banco inclinado",
+        "en": "Incline neck rotation"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-rotation-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-rotation-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/neck-rotation.json"
     }
   ]
 }

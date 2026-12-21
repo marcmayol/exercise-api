@@ -1,0 +1,78 @@
+{
+  "slug": "neck-extension",
+  "name": {
+    "es": "Extensión de cuello tumbado",
+    "en": "Lying neck extension"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "bodyweight",
+    "es": "Peso corporal",
+    "en": "Bodyweight"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [
+    {
+      "id": "trapezius",
+      "es": "Trapecio",
+      "en": "Trapezius"
+    }
+  ],
+  "instructions": {
+    "es": [
+      "Túmbate boca abajo en un banco plano, con el pecho apoyado en el borde y la cabeza fuera.",
+      "Sujétate a las patas del banco y deja que la cabeza baje despacio hasta notar un estiramiento suave en la nuca.",
+      "Sube la cabeza hasta alinearla con la espalda, con la mirada hacia el suelo, y para ahí.",
+      "Baja controlando el movimiento y repite."
+    ],
+    "en": [
+      "Lie face down on a flat bench with your chest at the edge and your head off the end.",
+      "Hold the legs of the bench and let your head lower slowly until you feel a gentle stretch in the back of your neck.",
+      "Raise your head until it lines up with your back, eyes on the floor, and stop there.",
+      "Lower under control and repeat."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Pasar de la línea de la espalda y doblar el cuello hacia atrás.",
+      "Subir con impulso en vez de hacerlo despacio.",
+      "Arquear la zona lumbar para levantar más la cabeza."
+    ],
+    "en": [
+      "Extending beyond the line of your back and bending your neck backward.",
+      "Using momentum to lift instead of doing it slowly.",
+      "Arching your lower back to lift your head higher."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "Extensión de cuello con arnés cuando domines el movimiento.",
+      "Chin tuck (retracción de cuello).",
+      "Encogimientos con mancuernas para el trapecio."
+    ],
+    "en": [
+      "Neck extension with harness when you master the movement.",
+      "Chin tuck.",
+      "Dumbbell shrugs for traps."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/neck-extension-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/neck-extension-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension-f.svg"
+  }
+}

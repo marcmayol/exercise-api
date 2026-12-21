@@ -1,0 +1,72 @@
+{
+  "slug": "neck-curl",
+  "name": {
+    "es": "Curl de cuello tumbado",
+    "en": "Lying neck curl"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "bodyweight",
+    "es": "Peso corporal",
+    "en": "Bodyweight"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+    "es": [
+      "Túmbate boca arriba en un banco plano, con los hombros en el borde y la cabeza fuera, sin apoyo.",
+      "Apoya los pies en el suelo y deja que la cabeza baje despacio hasta notar un estiramiento suave en la parte delantera del cuello.",
+      "Lleva la barbilla hacia el pecho sin despegar los hombros del banco.",
+      "Baja la cabeza controlando el movimiento y repite."
+    ],
+    "en": [
+      "Lie face up on a flat bench with your shoulders at the edge and your head off the end, unsupported.",
+      "Keep your feet on the floor and let your head lower slowly until you feel a gentle stretch in the front of your neck.",
+      "Bring your chin towards your chest without lifting your shoulders off the bench.",
+      "Lower your head under control and repeat."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Despegar los hombros del banco y convertirlo en un abdominal.",
+      "Dejar caer la cabeza de golpe en la bajada.",
+      "Empezar en frío, sin uno o dos minutos de movimientos suaves de cuello."
+    ],
+    "en": [
+      "Lifting your shoulders off the bench and turning it into a crunch.",
+      "Dropping your head abruptly on the descent.",
+      "Starting cold, without one or two minutes of gentle neck movements."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "Chin tuck (retracción de cuello).",
+      "El mismo gesto tumbado en el suelo, con menos recorrido.",
+      "Curl de cuello con disco cuando domines el movimiento."
+    ],
+    "en": [
+      "Chin tuck.",
+      "Same motion lying on the floor, with less range.",
+      "Neck curl with a plate when you master the movement."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/neck-curl-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/neck-curl-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl-f.svg"
+  }
+}

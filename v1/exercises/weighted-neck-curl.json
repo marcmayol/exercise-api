@@ -1,0 +1,72 @@
+{
+  "slug": "weighted-neck-curl",
+  "name": {
+    "es": "Curl de cuello con disco",
+    "en": "Weighted neck curl"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "plate",
+    "es": "Disco",
+    "en": "Weight plate"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+    "es": [
+      "Túmbate boca arriba en un banco plano, con los hombros en el borde y la cabeza fuera.",
+      "Coloca una toalla doblada sobre la frente, apoya encima un disco ligero y sujétalo con las dos manos.",
+      "Lleva la barbilla hacia el pecho acompañando el disco con las manos, sin empujarlo ni tirar de él.",
+      "Baja despacio hasta notar un estiramiento suave y repite."
+    ],
+    "en": [
+      "Lie face up on a flat bench with your shoulders at the edge and your head off the end.",
+      "Place a folded towel on your forehead, rest a light plate on top and hold it with both hands.",
+      "Bring your chin towards your chest, guiding the plate with your hands without pushing or pulling it.",
+      "Lower slowly until you feel a gentle stretch and repeat."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Cargar demasiado peso antes de dominar el movimiento sin carga.",
+      "Tirar del disco con los brazos en vez de mover el cuello.",
+      "Apoyar el disco directamente en la frente, sin toalla ni acolchado."
+    ],
+    "en": [
+      "Loading too much weight before mastering the movement without load.",
+      "Pulling the plate with your arms instead of moving your neck.",
+      "Placing the plate directly on your forehead without a towel or padding."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "Curl de cuello sin peso.",
+      "Una mancuerna ligera bien apoyada en lugar del disco.",
+      "Chin tuck (retracción de cuello)."
+    ],
+    "en": [
+      "Neck curl without weight.",
+      "A light dumbbell well-supported instead of the plate.",
+      "Chin tuck."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/weighted-neck-curl-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/weighted-neck-curl-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl-f.svg"
+  }
+}

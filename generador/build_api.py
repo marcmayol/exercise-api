@@ -11,7 +11,7 @@ import os, re, json, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)                                   # exercise-api
-GEN_IMGS = r"C:/Users/marcm/Desktop/CatalogoEjercicios/generados"
+GEN_IMGS = r"C:/Users/marcm/Documents/Proyectos apps/Ejercicios/CatalogoEjercicios/generados"
 BASE = "https://marcmayol.com/exercise-api"              # URL pública (Pages)
 
 MUSCLES = {
@@ -22,13 +22,14 @@ MUSCLES = {
   "trapezius":{"es":"Trapecio","en":"Trapezius"}, "lower-back":{"es":"Lumbar","en":"Lower back"},
   "gluteal":{"es":"Glúteo","en":"Glutes"}, "quadriceps":{"es":"Cuádriceps","en":"Quadriceps"},
   "hamstring":{"es":"Femoral","en":"Hamstrings"}, "calves":{"es":"Gemelos","en":"Calves"},
-  "adductors":{"es":"Aductores","en":"Adductors"},
+  "adductors":{"es":"Aductores","en":"Adductors"}, "neck":{"es":"Cuello","en":"Neck"},
 }
 
 EQUIP = {  # tipos de equipamiento (ES/EN)
   "machine":{"es":"Máquina","en":"Machine"}, "cable":{"es":"Polea","en":"Cable"},
   "barbell":{"es":"Barra","en":"Barbell"}, "dumbbell":{"es":"Mancuerna","en":"Dumbbell"},
   "bodyweight":{"es":"Peso corporal","en":"Bodyweight"}, "cardio":{"es":"Cardio","en":"Cardio"},
+  "plate":{"es":"Disco","en":"Weight plate"},
 }
 EQUIPMENT = {  # slug -> tipo de equipamiento
   "seated-chest-press":"machine","incline-chest-press-machine":"machine","butterflies":"machine",

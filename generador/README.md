@@ -4,7 +4,7 @@ Todo lo publicado (`v1/`, `images/`, `muscle-maps/`) es **generado**: no se edit
 La fuente son `exercises_seed.json` (raíz) y los ficheros de este directorio.
 
 > **Ojo:** las ilustraciones NO se generan aquí. Viven en
-> `C:\Users\marcm\Desktop\CatalogoEjercicios\` (`generador/gen_bmf.py` las crea,
+> `C:\Users\marcm\Documents\Proyectos apps\Ejercicios\CatalogoEjercicios\` (`generador/gen_bmf.py` las crea,
 > `generados/*.png` las guarda) y `build_api.py` las copia desde allí. Si mueves ese
 > directorio, ajusta `GEN_IMGS` en `build_api.py`.
 
@@ -39,6 +39,8 @@ Hace falta `generador/.env` con `OPENAI_API_KEY=...` (no se sube).
 2. **Míralas una a una antes de seguir.** Cada lote trae fallos de técnica (un objeto que
    atraviesa el cuerpo, los dos fotogramas idénticos, una mano que no agarra nada).
    Corrige la técnica en el prompt y regenera con `--force`.
+   Si aun así no acierta la postura, dale una **guía de pose**: copia el fotograma bueno, gira
+   la parte del cuerpo que se mueve y pide que limpie el collage (`fix_cuello_guia.py`).
 
 3. **Ficha.** Añade la entrada a `exercises_seed.json`.
 

@@ -1,0 +1,72 @@
+{
+  "slug": "neck-rotation",
+  "name": {
+    "es": "Rotación de cuello en banco inclinado",
+    "en": "Incline neck rotation"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "bodyweight",
+    "es": "Peso corporal",
+    "en": "Bodyweight"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+    "es": [
+      "Recuéstate en un banco inclinado, con la espalda y los hombros apoyados y la mirada al frente.",
+      "Gira la cabeza despacio hacia un lado, llevando la barbilla hacia el hombro, sin forzar el final del recorrido.",
+      "Vuelve al centro controlando el movimiento.",
+      "Gira hacia el otro lado y sigue alternando."
+    ],
+    "en": [
+      "Lie back on an incline bench with your back and shoulders supported and your eyes facing forward.",
+      "Turn your head slowly to one side, bringing your chin towards your shoulder, without forcing the end of the range.",
+      "Return to the centre under control.",
+      "Turn to the other side and keep alternating."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Girar rápido o a tirones.",
+      "Forzar el final del recorrido.",
+      "Levantar o girar los hombros junto con la cabeza."
+    ],
+    "en": [
+      "Turning quickly or with jerks.",
+      "Forcing the end of the range.",
+      "Lifting or rotating your shoulders along with your head."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "Rotación de cuello sentado o de pie.",
+      "Flexión lateral de cuello tumbado.",
+      "Chin tuck (retracción de cuello)."
+    ],
+    "en": [
+      "Seated or standing neck rotation.",
+      "Lying lateral neck flexion.",
+      "Chin tuck."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/neck-rotation-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/neck-rotation-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation-f.svg"
+  }
+}

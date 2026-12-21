@@ -1,6 +1,6 @@
 # Exercise API — Dataset para IA
 
-Convierte la Exercise API (151 ejercicios) en un **dataset multimodal bilingüe (ES/EN)**
+Convierte la Exercise API (157 ejercicios) en un **dataset multimodal bilingüe (ES/EN)**
 listo para Hugging Face. Se genera con `make_dataset.py` a partir de `v1/dataset.json` y
 las imágenes del proyecto.
 
@@ -13,9 +13,9 @@ python make_dataset.py     # produce ./build/
 
 | Archivo | Filas | Uso |
 |---|---|---|
-| `images/` + `metadata.jsonl` | 302 | **Visión / multimodal**: clasificación de imagen e image-to-text (captioning / VQA). Formato Hugging Face `imagefolder`. |
+| `images/` + `metadata.jsonl` | 314 | **Visión / multimodal**: clasificación de imagen e image-to-text (captioning / VQA). Formato Hugging Face `imagefolder`. |
 | `instructions.jsonl` | 1812 | **Fine-tuning de LLM**: pares instrucción→respuesta bilingües. |
-| `exercises.jsonl` / `exercises.csv` | 151 | **Tabla plana**: una fila por ejercicio. |
+| `exercises.jsonl` / `exercises.csv` | 157 | **Tabla plana**: una fila por ejercicio. |
 | `README.md` | — | Dataset card (con front-matter YAML de Hugging Face). |
 
 Cada imagen lleva etiquetas: grupo muscular, equipamiento, músculo principal/secundario,

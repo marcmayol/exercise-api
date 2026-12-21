@@ -47,5 +47,12 @@
     "en": "Cardio",
     "count": 11,
     "url": "https://marcmayol.com/exercise-api/v1/by-group/cardio.json"
+  },
+  {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck",
+    "count": 6,
+    "url": "https://marcmayol.com/exercise-api/v1/by-group/neck.json"
   }
 ]

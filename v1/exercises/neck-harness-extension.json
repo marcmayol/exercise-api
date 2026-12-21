@@ -1,0 +1,78 @@
+{
+  "slug": "neck-harness-extension",
+  "name": {
+    "es": "Extensión de cuello con arnés",
+    "en": "Neck harness extension"
+  },
+  "group": {
+    "id": "neck",
+    "es": "Cuello",
+    "en": "Neck"
+  },
+  "equipment": {
+    "id": "plate",
+    "es": "Disco",
+    "en": "Weight plate"
+  },
+  "primaryMuscles": [
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
+    }
+  ],
+  "secondaryMuscles": [
+    {
+      "id": "trapezius",
+      "es": "Trapecio",
+      "en": "Trapezius"
+    }
+  ],
+  "instructions": {
+    "es": [
+      "Ajústate el arnés a la cabeza y cuelga un disco ligero de la cadena.",
+      "De pie, dobla un poco las rodillas, inclina el tronco hacia delante con la espalda recta y apoya las manos en los muslos.",
+      "Baja la barbilla hacia el pecho despacio, sin mover el tronco.",
+      "Sube la cabeza hasta alinearla con la espalda, sin pasar de ahí, y repite."
+    ],
+    "en": [
+      "Fit the harness to your head and hang a light plate from the chain.",
+      "Stand with your knees slightly bent, hinge forward with a straight back and rest your hands on your thighs.",
+      "Lower your chin towards your chest slowly, without moving your torso.",
+      "Raise your head until it lines up with your back, no further, and repeat."
+    ]
+  },
+  "mistakes": {
+    "es": [
+      "Mover el tronco para levantar el disco.",
+      "Echar la cabeza hacia atrás más allá de la línea de la espalda.",
+      "Balancear el disco con repeticiones rápidas."
+    ],
+    "en": [
+      "Moving your torso to lift the plate.",
+      "Tilting your head back beyond the line of your spine.",
+      "Swinging the plate with quick repetitions."
+    ]
+  },
+  "alternatives": {
+    "es": [
+      "Extensión de cuello tumbado sin peso.",
+      "El mismo ejercicio sentado en un banco, con los antebrazos en los muslos.",
+      "Encogimientos con mancuernas para el trapecio."
+    ],
+    "en": [
+      "Lying neck extension without weight.",
+      "Same exercise seated on a bench, forearms on thighs.",
+      "Dumbbell shrugs for traps."
+    ]
+  },
+  "images": {
+    "male": "https://marcmayol.com/exercise-api/images/neck-harness-extension-m.jpg",
+    "female": "https://marcmayol.com/exercise-api/images/neck-harness-extension-f.jpg"
+  },
+  "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension.svg",
+  "muscleMaps": {
+    "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension.svg",
+    "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension-f.svg"
+  }
+}

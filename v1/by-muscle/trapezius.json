@@ -4,7 +4,7 @@
     "es": "Trapecio",
     "en": "Trapezius"
   },
-  "count": 16,
+  "count": 19,
   "exercises": [
     {
       "slug": "seated-row-machine",
@@ -357,6 +357,72 @@
         "female": "https://marcmayol.com/exercise-api/images/chin-tuck-f.jpg"
       },
       "url": "https://marcmayol.com/exercise-api/v1/exercises/chin-tuck.json"
+    },
+    {
+      "slug": "neck-extension",
+      "name": {
+        "es": "Extensión de cuello tumbado",
+        "en": "Lying neck extension"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-extension-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-extension-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/neck-extension.json"
+    },
+    {
+      "slug": "neck-harness-extension",
+      "name": {
+        "es": "Extensión de cuello con arnés",
+        "en": "Neck harness extension"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "plate",
+        "es": "Disco",
+        "en": "Weight plate"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-harness-extension-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-harness-extension-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/neck-harness-extension.json"
+    },
+    {
+      "slug": "side-lying-neck-flexion",
+      "name": {
+        "es": "Flexión lateral de cuello con disco",
+        "en": "Weighted side-lying neck flexion"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "plate",
+        "es": "Disco",
+        "en": "Weight plate"
+      },
+      "image": {
+        "male": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-f.jpg"
+      },
+      "url": "https://marcmayol.com/exercise-api/v1/exercises/side-lying-neck-flexion.json"
     }
   ]
 }

@@ -2134,5 +2134,83 @@
       "obliques",
       "quadriceps"
     ]
+  },
+  {
+    "slug": "neck-curl",
+    "es": "Curl de cuello tumbado",
+    "en": "Lying neck curl",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "bodyweight",
+    "primary": [
+      "neck"
+    ],
+    "secondary": []
+  },
+  {
+    "slug": "weighted-neck-curl",
+    "es": "Curl de cuello con disco",
+    "en": "Weighted neck curl",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "plate",
+    "primary": [
+      "neck"
+    ],
+    "secondary": []
+  },
+  {
+    "slug": "neck-extension",
+    "es": "Extensión de cuello tumbado",
+    "en": "Lying neck extension",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "bodyweight",
+    "primary": [
+      "neck"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  {
+    "slug": "neck-harness-extension",
+    "es": "Extensión de cuello con arnés",
+    "en": "Neck harness extension",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "plate",
+    "primary": [
+      "neck"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  {
+    "slug": "neck-rotation",
+    "es": "Rotación de cuello en banco inclinado",
+    "en": "Incline neck rotation",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "bodyweight",
+    "primary": [
+      "neck"
+    ],
+    "secondary": []
+  },
+  {
+    "slug": "side-lying-neck-flexion",
+    "es": "Flexión lateral de cuello con disco",
+    "en": "Weighted side-lying neck flexion",
+    "group_es": "Cuello",
+    "group_en": "Neck",
+    "equipment": "plate",
+    "primary": [
+      "neck"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
   }
 ]

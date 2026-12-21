@@ -1,8 +1,8 @@
 {
   "name": "Exercise API dataset",
   "base": "https://marcmayol.com/exercise-api",
-  "generated": "2026-08-14",
-  "count": 151,
+  "generated": "2026-12-21",
+  "count": 157,
   "license": "Ilustraciones y datos propios · mapas musculares a partir de react-native-body-highlighter (MIT)",
   "groups": [
     {
@@ -46,6 +46,12 @@
       "es": "Cardio",
       "en": "Cardio",
       "count": 11
+    },
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck",
+      "count": 6
     }
   ],
   "muscles": [
@@ -123,6 +129,11 @@
       "id": "adductors",
       "es": "Aductores",
       "en": "Adductors"
+    },
+    {
+      "id": "neck",
+      "es": "Cuello",
+      "en": "Neck"
     }
   ],
   "equipment": [
@@ -154,13 +165,19 @@
       "id": "bodyweight",
       "es": "Peso corporal",
       "en": "Bodyweight",
-      "count": 56
+      "count": 59
     },
     {
       "id": "cardio",
       "es": "Cardio",
       "en": "Cardio",
       "count": 7
+    },
+    {
+      "id": "plate",
+      "es": "Disco",
+      "en": "Weight plate",
+      "count": 3
     }
   ],
   "exercises": [
@@ -12271,6 +12288,456 @@
       "muscleMaps": {
         "male": "https://marcmayol.com/exercise-api/muscle-maps/lying-leg-raise.svg",
         "female": "https://marcmayol.com/exercise-api/muscle-maps/lying-leg-raise-f.svg"
+      }
+    },
+    {
+      "slug": "neck-curl",
+      "name": {
+        "es": "Curl de cuello tumbado",
+        "en": "Lying neck curl"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [],
+      "instructions": {
+        "es": [
+          "Túmbate boca arriba en un banco plano, con los hombros en el borde y la cabeza fuera, sin apoyo.",
+          "Apoya los pies en el suelo y deja que la cabeza baje despacio hasta notar un estiramiento suave en la parte delantera del cuello.",
+          "Lleva la barbilla hacia el pecho sin despegar los hombros del banco.",
+          "Baja la cabeza controlando el movimiento y repite."
+        ],
+        "en": [
+          "Lie face up on a flat bench with your shoulders at the edge and your head off the end, unsupported.",
+          "Keep your feet on the floor and let your head lower slowly until you feel a gentle stretch in the front of your neck.",
+          "Bring your chin towards your chest without lifting your shoulders off the bench.",
+          "Lower your head under control and repeat."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Despegar los hombros del banco y convertirlo en un abdominal.",
+          "Dejar caer la cabeza de golpe en la bajada.",
+          "Empezar en frío, sin uno o dos minutos de movimientos suaves de cuello."
+        ],
+        "en": [
+          "Lifting your shoulders off the bench and turning it into a crunch.",
+          "Dropping your head abruptly on the descent.",
+          "Starting cold, without one or two minutes of gentle neck movements."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "Chin tuck (retracción de cuello).",
+          "El mismo gesto tumbado en el suelo, con menos recorrido.",
+          "Curl de cuello con disco cuando domines el movimiento."
+        ],
+        "en": [
+          "Chin tuck.",
+          "Same motion lying on the floor, with less range.",
+          "Neck curl with a plate when you master the movement."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-curl-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-curl-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-curl-f.svg"
+      }
+    },
+    {
+      "slug": "weighted-neck-curl",
+      "name": {
+        "es": "Curl de cuello con disco",
+        "en": "Weighted neck curl"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "plate",
+        "es": "Disco",
+        "en": "Weight plate"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [],
+      "instructions": {
+        "es": [
+          "Túmbate boca arriba en un banco plano, con los hombros en el borde y la cabeza fuera.",
+          "Coloca una toalla doblada sobre la frente, apoya encima un disco ligero y sujétalo con las dos manos.",
+          "Lleva la barbilla hacia el pecho acompañando el disco con las manos, sin empujarlo ni tirar de él.",
+          "Baja despacio hasta notar un estiramiento suave y repite."
+        ],
+        "en": [
+          "Lie face up on a flat bench with your shoulders at the edge and your head off the end.",
+          "Place a folded towel on your forehead, rest a light plate on top and hold it with both hands.",
+          "Bring your chin towards your chest, guiding the plate with your hands without pushing or pulling it.",
+          "Lower slowly until you feel a gentle stretch and repeat."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Cargar demasiado peso antes de dominar el movimiento sin carga.",
+          "Tirar del disco con los brazos en vez de mover el cuello.",
+          "Apoyar el disco directamente en la frente, sin toalla ni acolchado."
+        ],
+        "en": [
+          "Loading too much weight before mastering the movement without load.",
+          "Pulling the plate with your arms instead of moving your neck.",
+          "Placing the plate directly on your forehead without a towel or padding."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "Curl de cuello sin peso.",
+          "Una mancuerna ligera bien apoyada en lugar del disco.",
+          "Chin tuck (retracción de cuello)."
+        ],
+        "en": [
+          "Neck curl without weight.",
+          "A light dumbbell well-supported instead of the plate.",
+          "Chin tuck."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/weighted-neck-curl-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/weighted-neck-curl-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/weighted-neck-curl-f.svg"
+      }
+    },
+    {
+      "slug": "neck-extension",
+      "name": {
+        "es": "Extensión de cuello tumbado",
+        "en": "Lying neck extension"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [
+        {
+          "id": "trapezius",
+          "es": "Trapecio",
+          "en": "Trapezius"
+        }
+      ],
+      "instructions": {
+        "es": [
+          "Túmbate boca abajo en un banco plano, con el pecho apoyado en el borde y la cabeza fuera.",
+          "Sujétate a las patas del banco y deja que la cabeza baje despacio hasta notar un estiramiento suave en la nuca.",
+          "Sube la cabeza hasta alinearla con la espalda, con la mirada hacia el suelo, y para ahí.",
+          "Baja controlando el movimiento y repite."
+        ],
+        "en": [
+          "Lie face down on a flat bench with your chest at the edge and your head off the end.",
+          "Hold the legs of the bench and let your head lower slowly until you feel a gentle stretch in the back of your neck.",
+          "Raise your head until it lines up with your back, eyes on the floor, and stop there.",
+          "Lower under control and repeat."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Pasar de la línea de la espalda y doblar el cuello hacia atrás.",
+          "Subir con impulso en vez de hacerlo despacio.",
+          "Arquear la zona lumbar para levantar más la cabeza."
+        ],
+        "en": [
+          "Extending beyond the line of your back and bending your neck backward.",
+          "Using momentum to lift instead of doing it slowly.",
+          "Arching your lower back to lift your head higher."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "Extensión de cuello con arnés cuando domines el movimiento.",
+          "Chin tuck (retracción de cuello).",
+          "Encogimientos con mancuernas para el trapecio."
+        ],
+        "en": [
+          "Neck extension with harness when you master the movement.",
+          "Chin tuck.",
+          "Dumbbell shrugs for traps."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-extension-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-extension-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-extension-f.svg"
+      }
+    },
+    {
+      "slug": "neck-harness-extension",
+      "name": {
+        "es": "Extensión de cuello con arnés",
+        "en": "Neck harness extension"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "plate",
+        "es": "Disco",
+        "en": "Weight plate"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [
+        {
+          "id": "trapezius",
+          "es": "Trapecio",
+          "en": "Trapezius"
+        }
+      ],
+      "instructions": {
+        "es": [
+          "Ajústate el arnés a la cabeza y cuelga un disco ligero de la cadena.",
+          "De pie, dobla un poco las rodillas, inclina el tronco hacia delante con la espalda recta y apoya las manos en los muslos.",
+          "Baja la barbilla hacia el pecho despacio, sin mover el tronco.",
+          "Sube la cabeza hasta alinearla con la espalda, sin pasar de ahí, y repite."
+        ],
+        "en": [
+          "Fit the harness to your head and hang a light plate from the chain.",
+          "Stand with your knees slightly bent, hinge forward with a straight back and rest your hands on your thighs.",
+          "Lower your chin towards your chest slowly, without moving your torso.",
+          "Raise your head until it lines up with your back, no further, and repeat."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Mover el tronco para levantar el disco.",
+          "Echar la cabeza hacia atrás más allá de la línea de la espalda.",
+          "Balancear el disco con repeticiones rápidas."
+        ],
+        "en": [
+          "Moving your torso to lift the plate.",
+          "Tilting your head back beyond the line of your spine.",
+          "Swinging the plate with quick repetitions."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "Extensión de cuello tumbado sin peso.",
+          "El mismo ejercicio sentado en un banco, con los antebrazos en los muslos.",
+          "Encogimientos con mancuernas para el trapecio."
+        ],
+        "en": [
+          "Lying neck extension without weight.",
+          "Same exercise seated on a bench, forearms on thighs.",
+          "Dumbbell shrugs for traps."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-harness-extension-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-harness-extension-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-harness-extension-f.svg"
+      }
+    },
+    {
+      "slug": "neck-rotation",
+      "name": {
+        "es": "Rotación de cuello en banco inclinado",
+        "en": "Incline neck rotation"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "bodyweight",
+        "es": "Peso corporal",
+        "en": "Bodyweight"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [],
+      "instructions": {
+        "es": [
+          "Recuéstate en un banco inclinado, con la espalda y los hombros apoyados y la mirada al frente.",
+          "Gira la cabeza despacio hacia un lado, llevando la barbilla hacia el hombro, sin forzar el final del recorrido.",
+          "Vuelve al centro controlando el movimiento.",
+          "Gira hacia el otro lado y sigue alternando."
+        ],
+        "en": [
+          "Lie back on an incline bench with your back and shoulders supported and your eyes facing forward.",
+          "Turn your head slowly to one side, bringing your chin towards your shoulder, without forcing the end of the range.",
+          "Return to the centre under control.",
+          "Turn to the other side and keep alternating."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Girar rápido o a tirones.",
+          "Forzar el final del recorrido.",
+          "Levantar o girar los hombros junto con la cabeza."
+        ],
+        "en": [
+          "Turning quickly or with jerks.",
+          "Forcing the end of the range.",
+          "Lifting or rotating your shoulders along with your head."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "Rotación de cuello sentado o de pie.",
+          "Flexión lateral de cuello tumbado.",
+          "Chin tuck (retracción de cuello)."
+        ],
+        "en": [
+          "Seated or standing neck rotation.",
+          "Lying lateral neck flexion.",
+          "Chin tuck."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/neck-rotation-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/neck-rotation-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/neck-rotation-f.svg"
+      }
+    },
+    {
+      "slug": "side-lying-neck-flexion",
+      "name": {
+        "es": "Flexión lateral de cuello con disco",
+        "en": "Weighted side-lying neck flexion"
+      },
+      "group": {
+        "id": "neck",
+        "es": "Cuello",
+        "en": "Neck"
+      },
+      "equipment": {
+        "id": "plate",
+        "es": "Disco",
+        "en": "Weight plate"
+      },
+      "primaryMuscles": [
+        {
+          "id": "neck",
+          "es": "Cuello",
+          "en": "Neck"
+        }
+      ],
+      "secondaryMuscles": [
+        {
+          "id": "trapezius",
+          "es": "Trapecio",
+          "en": "Trapezius"
+        }
+      ],
+      "instructions": {
+        "es": [
+          "Túmbate de lado en un banco plano, con el hombro de abajo en el borde y la cabeza fuera.",
+          "Apoya un disco ligero sobre el lado de la cabeza que queda arriba y sujétalo con la mano. Empieza sin peso si es la primera vez.",
+          "Baja la cabeza de lado, despacio, hasta notar un estiramiento suave, con la cara mirando siempre al frente.",
+          "Sube llevando la oreja de arriba hacia el hombro. Al acabar la serie, cambia de lado."
+        ],
+        "en": [
+          "Lie on your side on a flat bench with your lower shoulder at the edge and your head off the end.",
+          "Rest a light plate on the upper side of your head and hold it with your hand. Start without weight if it is your first time.",
+          "Lower your head sideways slowly until you feel a gentle stretch, always facing straight ahead.",
+          "Raise it by bringing your upper ear towards your shoulder. Switch sides when you finish the set."
+        ]
+      },
+      "mistakes": {
+        "es": [
+          "Girar la cara hacia el techo o hacia el suelo.",
+          "Encoger el hombro hacia la oreja en vez de mover la cabeza.",
+          "Entrenar un lado más que el otro."
+        ],
+        "en": [
+          "Turning your face towards the ceiling or floor.",
+          "Shrugging your shoulder towards your ear instead of moving your head.",
+          "Training one side more than the other."
+        ]
+      },
+      "alternatives": {
+        "es": [
+          "El mismo ejercicio sin disco.",
+          "Flexión lateral de cuello sentado, con la mano como resistencia.",
+          "Rotación de cuello en banco inclinado."
+        ],
+        "en": [
+          "Same exercise without a plate.",
+          "Seated lateral neck flexion using your hand for resistance.",
+          "Neck rotation on an incline bench."
+        ]
+      },
+      "images": {
+        "male": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-m.jpg",
+        "female": "https://marcmayol.com/exercise-api/images/side-lying-neck-flexion-f.jpg"
+      },
+      "muscleMap": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion.svg",
+      "muscleMaps": {
+        "male": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion.svg",
+        "female": "https://marcmayol.com/exercise-api/muscle-maps/side-lying-neck-flexion-f.svg"
       }
     }
   ]

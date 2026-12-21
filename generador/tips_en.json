@@ -1961,5 +1961,83 @@
       "Dumbbell reverse fly."
     ],
     "_firma": "6130faca7a7d"
+  },
+  "neck-curl": {
+    "mistakes": [
+      "Lifting your shoulders off the bench and turning it into a crunch.",
+      "Dropping your head abruptly on the descent.",
+      "Starting cold, without one or two minutes of gentle neck movements."
+    ],
+    "alternatives": [
+      "Chin tuck.",
+      "Same motion lying on the floor, with less range.",
+      "Neck curl with a plate when you master the movement."
+    ],
+    "_firma": "a1623ee45fbd"
+  },
+  "neck-extension": {
+    "mistakes": [
+      "Extending beyond the line of your back and bending your neck backward.",
+      "Using momentum to lift instead of doing it slowly.",
+      "Arching your lower back to lift your head higher."
+    ],
+    "alternatives": [
+      "Neck extension with harness when you master the movement.",
+      "Chin tuck.",
+      "Dumbbell shrugs for traps."
+    ],
+    "_firma": "1c0a9cb1f346"
+  },
+  "neck-harness-extension": {
+    "mistakes": [
+      "Moving your torso to lift the plate.",
+      "Tilting your head back beyond the line of your spine.",
+      "Swinging the plate with quick repetitions."
+    ],
+    "alternatives": [
+      "Lying neck extension without weight.",
+      "Same exercise seated on a bench, forearms on thighs.",
+      "Dumbbell shrugs for traps."
+    ],
+    "_firma": "acbf0770c96b"
+  },
+  "neck-rotation": {
+    "mistakes": [
+      "Turning quickly or with jerks.",
+      "Forcing the end of the range.",
+      "Lifting or rotating your shoulders along with your head."
+    ],
+    "alternatives": [
+      "Seated or standing neck rotation.",
+      "Lying lateral neck flexion.",
+      "Chin tuck."
+    ],
+    "_firma": "a286761f5749"
+  },
+  "side-lying-neck-flexion": {
+    "mistakes": [
+      "Turning your face towards the ceiling or floor.",
+      "Shrugging your shoulder towards your ear instead of moving your head.",
+      "Training one side more than the other."
+    ],
+    "alternatives": [
+      "Same exercise without a plate.",
+      "Seated lateral neck flexion using your hand for resistance.",
+      "Neck rotation on an incline bench."
+    ],
+    "_firma": "015e8c25ab0e"
+  },
+  "weighted-neck-curl": {
+    "mistakes": [
+      "Loading too much weight before mastering the movement without load.",
+      "Pulling the plate with your arms instead of moving your neck.",
+      "Placing the plate directly on your forehead without a towel or padding."
+    ],
+    "alternatives": [
+      "Neck curl without weight.",
+      "A light dumbbell well-supported instead of the plate.",
+      "Chin tuck."
+    ],
+    "_firma": "eae7bbbe77d9"
   }
 }

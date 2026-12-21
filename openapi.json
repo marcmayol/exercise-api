@@ -65,7 +65,7 @@
         "operationId": "listExercisesByGroup",
         "summary": "List the exercises of one muscle group",
         "parameters": [
-          { "name": "group", "in": "path", "required": true, "schema": { "type": "string", "enum": ["arms", "back", "cardio", "chest", "core", "legs", "shoulders"] } }
+          { "name": "group", "in": "path", "required": true, "schema": { "type": "string", "enum": ["arms", "back", "cardio", "chest", "core", "legs", "neck", "shoulders"] } }
         ],
         "responses": {
           "200": {
@@ -84,7 +84,7 @@
         "operationId": "listExercisesByMuscle",
         "summary": "List the exercises that work one muscle",
         "parameters": [
-          { "name": "muscle", "in": "path", "required": true, "schema": { "type": "string", "enum": ["abs", "adductors", "biceps", "calves", "chest", "deltoids", "forearm", "gluteal", "hamstring", "lower-back", "obliques", "quadriceps", "trapezius", "triceps", "upper-back"] } }
+          { "name": "muscle", "in": "path", "required": true, "schema": { "type": "string", "enum": ["abs", "adductors", "biceps", "calves", "chest", "deltoids", "forearm", "gluteal", "hamstring", "lower-back", "neck", "obliques", "quadriceps", "trapezius", "triceps", "upper-back"] } }
         ],
         "responses": {
           "200": {
@@ -103,7 +103,7 @@
         "operationId": "listExercisesByEquipment",
         "summary": "List the exercises that use one type of equipment",
         "parameters": [
-          { "name": "equipment", "in": "path", "required": true, "schema": { "type": "string", "enum": ["barbell", "bodyweight", "cable", "cardio", "dumbbell", "machine"] } }
+          { "name": "equipment", "in": "path", "required": true, "schema": { "type": "string", "enum": ["barbell", "bodyweight", "cable", "cardio", "dumbbell", "machine", "plate"] } }
         ],
         "responses": {
           "200": {
